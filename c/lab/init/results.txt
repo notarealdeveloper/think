@@ -1,0 +1,85 @@
+transfer False freeze False calibrate False
+gradient and permutation tests passed
+17 random novel-8 at checkpoints [12.01 11.13 10.84 14.06 13.57 13.38] CPU_s 0.617
+17 shuffled novel-8 at checkpoints [13.18 10.64 10.55 14.06 10.64 12.4 ] CPU_s 0.631
+17 bits novel-8 at checkpoints [13.28 21.   50.2  70.8  81.35 84.08] CPU_s 0.613
+17 ranks novel-8 at checkpoints [17.48 36.91 77.25 90.62 93.46 93.36] CPU_s 0.601
+17 two_scalars novel-8 at checkpoints [25.88 53.42 75.   88.96 89.06 94.24] CPU_s 0.701
+17 anchored novel-8 at checkpoints [17.97 63.48 94.04 96.09 95.7  98.93] CPU_s 0.686
+17 tails novel-8 at checkpoints [22.27 40.53 81.35 91.89 94.53 95.31] CPU_s 0.65
+42 random novel-8 at checkpoints [10.35 10.35 14.36 13.28 11.23 11.33] CPU_s 0.687
+42 shuffled novel-8 at checkpoints [12.7  14.55 12.6  11.91 12.7  12.89] CPU_s 0.594
+42 bits novel-8 at checkpoints [13.96 20.21 46.29 70.02 83.01 83.01] CPU_s 0.628
+42 ranks novel-8 at checkpoints [ 8.98 35.74 78.12 87.01 92.48 92.68] CPU_s 0.772
+42 two_scalars novel-8 at checkpoints [ 2.54 28.12 71.   85.94 91.89 93.07] CPU_s 0.721
+42 anchored novel-8 at checkpoints [20.12 50.29 93.07 94.04 94.24 96.19] CPU_s 0.703
+42 tails novel-8 at checkpoints [15.92 43.75 82.32 90.23 93.85 92.48] CPU_s 0.735
+99 random novel-8 at checkpoints [10.74 11.52 12.11 11.04 12.01  9.57] CPU_s 0.707
+99 shuffled novel-8 at checkpoints [13.38 12.5  13.09 11.62 11.62 11.52] CPU_s 0.729
+99 bits novel-8 at checkpoints [ 9.86 19.63 54.49 71.29 81.54 82.81] CPU_s 0.644
+99 ranks novel-8 at checkpoints [22.27 48.14 83.59 88.96 91.11 92.19] CPU_s 0.667
+99 two_scalars novel-8 at checkpoints [ 6.25 35.64 74.32 77.73 91.6  90.82] CPU_s 0.631
+99 anchored novel-8 at checkpoints [ 5.86 56.35 87.11 93.95 97.46 97.95] CPU_s 0.677
+99 tails novel-8 at checkpoints [25.49 53.03 87.01 92.77 93.65 94.92] CPU_s 0.639
+123 random novel-8 at checkpoints [10.84 11.23 10.74 13.67 11.33 10.94] CPU_s 0.695
+123 shuffled novel-8 at checkpoints [10.84 11.43 11.91 12.99 12.99 14.16] CPU_s 0.659
+123 bits novel-8 at checkpoints [13.87 24.22 53.22 70.51 80.27 83.79] CPU_s 0.627
+123 ranks novel-8 at checkpoints [12.4  45.51 80.86 88.96 92.19 93.95] CPU_s 0.637
+123 two_scalars novel-8 at checkpoints [24.9  58.3  73.05 82.23 89.26 90.33] CPU_s 0.754
+123 anchored novel-8 at checkpoints [25.78 81.45 91.11 94.73 92.77 93.46] CPU_s 0.677
+123 tails novel-8 at checkpoints [10.74 37.79 84.18 89.65 93.55 94.34] CPU_s 0.722
+857 random novel-8 at checkpoints [11.91 12.7  12.3  12.5  14.36 13.96] CPU_s 0.727
+857 shuffled novel-8 at checkpoints [13.18 12.7  11.23 10.94 12.5  13.18] CPU_s 0.749
+857 bits novel-8 at checkpoints [ 7.23 15.14 48.05 69.43 83.59 84.18] CPU_s 0.659
+857 ranks novel-8 at checkpoints [24.02 59.77 82.52 91.21 93.75 93.55] CPU_s 0.642
+857 two_scalars novel-8 at checkpoints [29.79 60.94 72.46 90.62 88.77 92.68] CPU_s 0.619
+857 anchored novel-8 at checkpoints [42.58 78.42 93.26 94.24 95.7  96.97] CPU_s 0.746
+857 tails novel-8 at checkpoints [20.02 58.3  86.82 94.04 93.85 95.12] CPU_s 0.668
+mean top1 pct (sd across seeds), median cumulative training process CPU seconds
+init step seen8 novel8 novel32 CPU_s
+random 0 12.44(1.25) 11.17(0.67) 3.05(0.60) 0.0000
+random 1 13.42(0.69) 11.39(0.76) 3.12(0.72) 0.0030
+random 8 17.58(2.03) 12.07(1.31) 2.64(0.61) 0.0225
+random 32 22.54(1.77) 12.91(1.07) 3.11(1.18) 0.0842
+random 128 45.00(0.67) 12.50(1.25) 2.42(0.69) 0.3522
+random 256 69.77(2.10) 11.84(1.62) 2.77(1.12) 0.6952
+shuffled 0 12.81(1.94) 12.66(0.94) 2.85(0.46) 0.0000
+shuffled 1 13.50(1.12) 12.36(1.32) 2.46(0.97) 0.0026
+shuffled 8 15.86(0.63) 11.88(0.91) 2.93(0.96) 0.0236
+shuffled 32 19.02(2.71) 12.30(1.10) 2.99(0.68) 0.0852
+shuffled 128 62.40(3.51) 12.09(0.85) 2.48(0.73) 0.3451
+shuffled 256 82.83(1.00) 12.83(0.87) 3.12(0.60) 0.6588
+bits 0 13.18(2.80) 11.64(2.67) 2.29(0.54) 0.0000
+bits 1 22.01(3.23) 20.04(2.92) 5.74(0.72) 0.0026
+bits 8 52.46(3.05) 50.45(3.07) 21.50(3.09) 0.0208
+bits 32 73.93(1.53) 70.41(0.64) 38.61(4.26) 0.0827
+bits 128 87.87(0.78) 81.95(1.20) 55.72(2.25) 0.3306
+bits 256 91.05(1.09) 83.57(0.56) 59.00(2.64) 0.6285
+ranks 0 17.99(6.61) 17.03(5.70) 5.62(2.35) 0.0000
+ranks 1 44.26(9.29) 45.21(8.71) 18.54(6.16) 0.0026
+ranks 8 82.66(2.70) 80.47(2.45) 44.79(5.76) 0.0195
+ranks 32 91.13(0.56) 89.36(1.47) 65.96(3.69) 0.0826
+ranks 128 94.12(0.54) 92.60(0.94) 77.32(3.79) 0.3221
+ranks 256 94.79(0.77) 93.14(0.63) 77.44(3.25) 0.6417
+two_scalars 0 17.79(12.14) 17.87(11.19) 7.58(5.22) 0.0000
+two_scalars 1 47.48(12.62) 47.29(13.02) 16.31(7.18) 0.0028
+two_scalars 8 73.59(1.38) 73.16(1.41) 31.45(3.42) 0.0213
+two_scalars 32 87.07(3.45) 85.10(4.66) 45.94(7.94) 0.0857
+two_scalars 128 91.86(1.25) 90.12(1.34) 46.02(4.33) 0.3190
+two_scalars 256 94.16(0.99) 92.23(1.45) 47.13(7.23) 0.7009
+anchored 0 22.36(11.39) 22.46(11.98) 9.30(9.48) 0.0000
+anchored 1 66.95(10.21) 66.00(12.16) 38.95(8.31) 0.0025
+anchored 8 91.45(1.97) 91.72(2.50) 74.16(6.68) 0.0203
+anchored 32 93.65(0.58) 94.61(0.79) 81.64(2.69) 0.0865
+anchored 128 93.40(1.46) 95.18(1.58) 81.46(3.45) 0.3484
+anchored 256 95.16(0.98) 96.70(1.86) 88.93(4.05) 0.6858
+tails 0 19.45(5.21) 18.89(5.13) 8.38(3.08) 0.0000
+tails 1 46.45(8.55) 46.68(7.76) 23.38(10.24) 0.0025
+tails 8 86.09(2.42) 84.34(2.29) 51.41(8.38) 0.0203
+tails 32 91.66(1.31) 91.72(1.61) 72.87(6.57) 0.0807
+tails 128 94.41(1.06) 93.89(0.34) 85.66(2.94) 0.3359
+tails 256 95.72(0.88) 94.43(1.03) 86.58(1.79) 0.6680
+zero-gradient controls, exact | ranks | rank ties | tails | tail ties pct (seen8, novel8, novel32)
+[[100.     94.883   9.727  95.449   8.203]
+ [100.     94.59   10.391  95.469   8.867]
+ [100.     77.734  40.312  90.488  18.047]]

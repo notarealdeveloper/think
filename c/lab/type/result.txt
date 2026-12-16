@@ -1,0 +1,44 @@
+x86_64 3.12.16 NumPy 2.3.5 sklearn 1.8.0
+6096 prefixes 189 groups [2415 2032 1649] fold sizes
+corpus/split SHA-256 efe9064352924b51424fae7e2031b75597caea9d5f855acaea2cbe9d59d60294
+encode CPU 12.537 us/file
+fixed head CPU 0.025 us/file
+unique 64-bit tokens 2894
+oracle memorization ceiling 99.95%
+libmagic prefix CPU 406.221 us/file
+method         micro% macro% text-only-macro%  fold-macro%
+random          7.12   6.98           6.94     6.0   7.2   6.8
+fixed          93.26  91.56          90.33    91.9  91.3  91.7
+magic          72.10  72.12          67.05    67.4  61.1  66.9
+random+mean     4.68   7.62           7.97     8.2   6.8   7.6
+mean           90.70  90.86          89.92    89.9  89.1  93.1
+fixed+mean     94.39  93.26          92.58    92.0  93.8  93.0
+linear         95.44  92.21          90.80    93.5  92.5  90.9
+grams          95.36  87.88          85.80    92.6  85.7  89.3
+grams+NB       77.43  46.45          40.59    48.6  48.4  38.5
+class count random fixed magic random+mean mean fixed+mean linear grams grams+NB
+h 802 7.9 79.8 66.0 4.1 75.1 84.3 86.7 92.1 40.5
+py 2497 6.8 94.0 60.9 2.6 89.7 94.5 97.1 98.6 99.4
+pm 140 7.9 90.7 21.4 10.0 84.3 87.1 83.6 80.7 0.0
+js 99 5.1 98.0 72.7 12.1 89.9 96.0 64.6 66.7 0.0
+css 88 9.1 77.3 53.4 10.2 84.1 84.1 92.0 80.7 2.3
+json 185 6.5 99.5 48.6 5.4 99.5 99.5 99.5 95.1 47.0
+csv 123 2.4 80.5 69.9 13.0 88.6 87.8 87.8 44.7 5.7
+xml 363 9.4 97.8 96.4 4.7 97.5 99.2 98.6 94.8 50.1
+svg 502 7.4 99.6 99.2 7.4 97.4 99.8 100.0 100.0 100.0
+html 94 5.3 77.7 96.8 10.6 83.0 86.2 90.4 90.4 5.3
+desktop 253 8.7 98.8 52.2 7.5 100.0 100.0 98.4 100.0 96.0
+png 799 6.5 100.0 100.0 4.1 100.0 100.0 100.0 99.9 99.7
+pdf 151 7.9 96.7 100.0 7.3 92.1 94.0 100.0 98.7 57.6
+average training CPU ms, coefficients bytes/model or scoring us/file
+C prior fit 0.094
+C prior score 0.540
+grams coefficients 22215786.667
+grams fit 9882.262
+grams score 1112.829
+linear coefficients 6760.000
+linear fit 34.599
+linear score 0.363
+mean fit 0.599
+random+mean fit 0.686
+fixed head most common errors [(('h', 'js'), 107), (('py', 'h'), 78), (('h', 'py'), 46), (('py', 'js'), 23), (('py', 'csv'), 22)]

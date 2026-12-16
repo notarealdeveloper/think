@@ -1,0 +1,63 @@
+transfer False freeze True calibrate False
+gradient and permutation tests passed
+17 bits novel-8 at checkpoints [13.28 21.   50.29 71.78 83.79 88.48] CPU_s 0.744
+17 ranks novel-8 at checkpoints [17.48 36.91 77.05 90.43 93.55 93.16] CPU_s 0.669
+17 two_scalars novel-8 at checkpoints [25.88 53.42 75.1  89.84 91.41 95.41] CPU_s 0.685
+17 anchored novel-8 at checkpoints [17.97 63.48 94.14 97.27 98.34 99.12] CPU_s 0.782
+17 tails novel-8 at checkpoints [22.27 40.53 81.54 91.6  94.34 94.82] CPU_s 0.721
+42 bits novel-8 at checkpoints [13.96 20.21 46.39 69.34 84.28 87.11] CPU_s 0.664
+42 ranks novel-8 at checkpoints [ 8.98 35.74 78.12 87.3  92.68 92.77] CPU_s 0.821
+42 two_scalars novel-8 at checkpoints [ 2.54 28.12 70.8  84.96 90.53 96.09] CPU_s 0.695
+42 anchored novel-8 at checkpoints [20.12 50.29 93.16 93.07 96.19 97.27] CPU_s 0.708
+42 tails novel-8 at checkpoints [15.92 43.75 82.32 89.84 94.14 92.68] CPU_s 0.684
+99 bits novel-8 at checkpoints [ 9.86 19.63 54.2  71.39 82.81 87.3 ] CPU_s 0.642
+99 ranks novel-8 at checkpoints [22.27 48.14 83.59 89.75 92.29 92.77] CPU_s 0.723
+99 two_scalars novel-8 at checkpoints [ 6.25 35.64 74.22 78.22 93.36 90.92] CPU_s 0.616
+99 anchored novel-8 at checkpoints [ 5.86 56.35 86.91 96.   96.88 97.56] CPU_s 0.645
+99 tails novel-8 at checkpoints [25.49 53.03 87.01 92.87 92.48 95.12] CPU_s 0.608
+123 bits novel-8 at checkpoints [13.87 24.22 53.22 70.12 81.74 87.7 ] CPU_s 0.662
+123 ranks novel-8 at checkpoints [12.4  45.51 80.96 89.16 91.99 94.34] CPU_s 0.649
+123 two_scalars novel-8 at checkpoints [24.9  58.3  72.95 83.3  89.75 93.16] CPU_s 0.669
+123 anchored novel-8 at checkpoints [25.78 81.45 91.02 96.29 93.46 97.07] CPU_s 0.707
+123 tails novel-8 at checkpoints [10.74 37.79 83.89 89.26 93.55 94.63] CPU_s 0.605
+857 bits novel-8 at checkpoints [ 7.23 15.14 48.05 69.53 85.74 87.5 ] CPU_s 0.618
+857 ranks novel-8 at checkpoints [24.02 59.77 82.42 91.02 94.34 92.68] CPU_s 0.62
+857 two_scalars novel-8 at checkpoints [29.79 60.94 72.56 90.04 87.89 92.29] CPU_s 0.656
+857 anchored novel-8 at checkpoints [42.58 78.42 93.16 94.92 96.68 95.31] CPU_s 0.63
+857 tails novel-8 at checkpoints [20.02 58.3  86.91 93.95 94.82 94.63] CPU_s 0.692
+mean top1 pct (sd across seeds), median cumulative training process CPU seconds
+init step seen8 novel8 novel32 CPU_s
+bits 0 13.18(2.80) 11.64(2.67) 2.29(0.54) 0.0000
+bits 1 22.01(3.23) 20.04(2.92) 5.74(0.72) 0.0024
+bits 8 52.05(3.02) 50.43(2.97) 21.54(3.09) 0.0190
+bits 32 72.54(1.26) 70.43(0.98) 38.98(4.17) 0.0806
+bits 128 85.98(0.55) 83.67(1.35) 61.00(3.14) 0.3158
+bits 256 89.43(1.04) 87.62(0.47) 70.92(3.35) 0.6622
+ranks 0 17.99(6.61) 17.03(5.70) 5.62(2.35) 0.0000
+ranks 1 44.14(9.40) 45.21(8.71) 18.54(6.16) 0.0028
+ranks 8 82.46(2.86) 80.43(2.49) 44.90(5.62) 0.0213
+ranks 32 90.84(0.62) 89.53(1.28) 66.29(3.34) 0.0815
+ranks 128 93.98(0.56) 92.97(0.86) 77.48(2.65) 0.3391
+ranks 256 93.73(1.12) 93.14(0.62) 77.91(2.75) 0.6690
+two_scalars 0 17.79(12.14) 17.87(11.19) 7.58(5.22) 0.0000
+two_scalars 1 47.09(12.49) 47.29(13.02) 16.31(7.18) 0.0026
+two_scalars 8 73.18(1.16) 73.12(1.47) 31.58(3.28) 0.0216
+two_scalars 32 86.11(3.84) 85.27(4.41) 48.28(9.07) 0.0828
+two_scalars 128 91.31(2.68) 90.59(1.81) 47.03(6.10) 0.3315
+two_scalars 256 93.95(1.56) 93.57(1.93) 47.38(8.92) 0.6690
+anchored 0 22.36(11.39) 22.46(11.98) 9.30(9.48) 0.0000
+anchored 1 67.21(10.29) 66.00(12.16) 38.95(8.31) 0.0026
+anchored 8 91.78(2.15) 91.68(2.59) 73.98(6.58) 0.0201
+anchored 32 95.74(1.01) 95.51(1.43) 81.39(4.27) 0.0812
+anchored 128 96.50(1.29) 96.31(1.60) 84.39(5.91) 0.3566
+anchored 256 97.25(1.32) 97.27(1.22) 88.40(2.32) 0.7066
+tails 0 19.45(5.21) 18.89(5.13) 8.38(3.08) 0.0000
+tails 1 46.39(8.65) 46.68(7.76) 23.38(10.24) 0.0029
+tails 8 85.80(2.40) 84.34(2.27) 51.62(8.33) 0.0196
+tails 32 91.48(1.42) 91.50(1.77) 72.68(6.86) 0.0786
+tails 128 94.41(1.11) 93.87(0.80) 86.11(1.88) 0.3343
+tails 256 95.04(1.20) 94.38(0.87) 88.63(1.63) 0.6843
+zero-gradient controls, exact | ranks | rank ties | tails | tail ties pct (seen8, novel8, novel32)
+[[100.     94.883   9.727  95.449   8.203]
+ [100.     94.59   10.391  95.469   8.867]
+ [100.     77.734  40.312  90.488  18.047]]

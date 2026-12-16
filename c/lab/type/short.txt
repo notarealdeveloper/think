@@ -1,0 +1,6 @@
+bytes accuracy macro_recall text_macro_recall distinct_prefixes distinct_tokens
+   64    76.71        75.64             71.21              3545             563
+  128    81.41        79.17             75.44              4768             988
+  256    88.12        86.40             83.99              5317            1668
+  512    91.34        90.60             89.13              5773            2211
+ 1024    93.26        91.56             90.33              6096            2894

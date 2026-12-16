@@ -1,0 +1,10 @@
+__pycache__/
+/init/encode
+/init/infer
+/init/encoded.tsv
+/init/calibrated.tsv
+/init/transfer.tsv
+/recall/mqar
+/route/jump
+/route/check
+/route/keys.so
