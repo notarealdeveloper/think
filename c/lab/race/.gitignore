@@ -1,0 +1,6 @@
+/data/
+/__pycache__/
+/encode.so
+/raw/
+/*.npz
+/definition.so

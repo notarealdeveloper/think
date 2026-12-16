@@ -17,14 +17,14 @@ lag = np.arange(T)[:,None]-np.arange(T)[None,:]
 mask = np.where(lag<0,-np.inf,0).astype('f')
 
 
-def initialize(rng, counts):
+def initialize(rng, counts, *, embedding=None):
     def normal(*shape, scale):
         return rng.standard_normal(shape, dtype=np.float32)*scale
     # Give one head a local preference. Both heads can change all their offsets.
     prior = np.zeros((H,T),'f')
     prior[0] = -0.5*np.arange(T)
     freq = (counts+0.5)/(counts.sum()+len(counts)*0.5)
-    return [normal(len(counts),D,scale=.06),
+    return [normal(len(counts),D,scale=.06) if embedding is None else embedding,
             normal(D,3*D,scale=.06),
             prior,normal(D,D,scale=.04),
             normal(D,F,scale=.09),normal(F,D,scale=.05),
@@ -52,9 +52,11 @@ def softmax(x):
     return x
 
 
-def net(weights,ids,target=None,train_rng=None):
-    """Train on all positions. For inference, return only the last position."""
-    embedding,qkv,bias,wo,up,down,out,offset = weights
+def net(weights,ids,target=None,train_rng=None,*,valid=None,all_positions=False):
+    """Optionally mask padded targets. Inference returns the last row by default."""
+    embedding,qkv,bias,wo,up,down,out,offset = weights[:8]
+    untied = len(weights)==9
+    readout = weights[8] if untied else embedding
     b,t = ids.shape
     learning = target is not None
 
@@ -68,7 +70,7 @@ def net(weights,ids,target=None,train_rng=None):
     x *= mx
     h,ih = norm(x)
     q,k,v = (h@qkv).reshape(b,t,3,H,R).transpose(2,0,3,1,4)
-    i = 0 if learning else t-1
+    i = 0 if learning or all_positions else t-1
     n = t-i
     q = q[:,:,i:]
     s = (q @ transpose(k))*(R**-.5)
@@ -84,7 +86,7 @@ def net(weights,ids,target=None,train_rng=None):
     f = relu*mf
     y,iy = norm(residual + f@down)
     rep = y@out
-    logits = rep@embedding.T
+    logits = rep@readout.T
     logits += offset
     prob = softmax(logits)
     if not learning:
@@ -92,13 +94,19 @@ def net(weights,ids,target=None,train_rng=None):
 
     rows = np.arange(b*t)
     labels = target.reshape(-1)
-    loss = -np.log(prob[rows,labels]).mean()
+    logloss = -np.log(prob[rows,labels])
+    loss = logloss.mean() if valid is None else logloss[valid.reshape(-1)].mean()
     g = prob
     g[rows,labels] -= 1
-    g /= b*t
+    if valid is None:
+        g /= b*t
+    else:
+        g *= valid.reshape(-1,1)
+        g /= valid.sum()
     doffset = g.sum(0)
-    dembed = g.T@rep
-    dr = g@embedding
+    dread = g.T@rep
+    dembed = np.zeros_like(embedding) if untied else dread
+    dr = g@readout
     dout = y.T@dr
     dy = backward_norm(dr@out.T,y,iy)
     ddown = f.T@dy
@@ -119,7 +127,7 @@ def net(weights,ids,target=None,train_rng=None):
     dqkv = h.T@joined
     dx = du + backward_norm(joined@qkv.T,h,ih)
     np.add.at(dembed,ids.reshape(-1),dx*mx*8)
-    return loss, [dembed,dqkv,dbias,dwo,dup,ddown,dout,doffset]
+    return loss, [dembed,dqkv,dbias,dwo,dup,ddown,dout,doffset] + ([dread] if untied else [])
 
 
 def check():

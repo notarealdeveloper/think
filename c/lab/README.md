@@ -2,6 +2,8 @@
 
 **Next experiment** · [What owns the next word?](seq/) tests the same question on held-out English, with sparse phrase memory, learned word roles and a small transformer.
 
+[Think on the clock](race/) compares random and bitwise initialization on Bach chord changes and tests word definitions from Sudocode. Timings include embedding construction.
+
 A file already knows its size, when it changed, and who its parent is. If each file is a token, how much should we expect a network to rediscover?
 
 **The most useful result was a repair.** We trained a tiny transformer to pick the largest, smallest, newest or oldest file. Its training lists had eight files. On lists of 32 new files from a different part of the filesystem, accuracy fell to 62.50%. We counted how many of 512 other, unlabeled files were smaller and how many were older. Substituting those local ranks in the input embeddings raised accuracy to **89.90% on exactly the same questions**, with no change to the trained weights.

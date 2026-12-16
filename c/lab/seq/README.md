@@ -2,6 +2,8 @@
 
 Someone says “I'd like milk in my coffee.” The **occurrence** owns an exact fact. At this position the next word was *coffee*. The **phrase** owns evidence. At other times the same history might lead to *tea*. Overwriting the earlier value throws away the very thing we want to predict.
 
+[Think on the clock](../race/) compares random and bitwise initialization on Bach chord changes and tests word definitions from Sudocode. Timings include embedding construction.
+
 The simplest change to think is to make `Next` a sparse vector of counters. Give the field an additive write. A single observation updates several overlapping histories. Read them by inheritance, with an explicit allowance for combinations that behave differently from their parts. Then learn which words can substitute for one another by counting their left and right neighbors.
 
 That last step worked well enough that a model using zero gradient steps got close to a small trained transformer on real text. We got the most consistent improvement by combining them.

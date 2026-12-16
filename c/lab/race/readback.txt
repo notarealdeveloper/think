@@ -1,0 +1,5 @@
+    random membership_auc 0.50033 position_top1 0.00184 n_member 2286 n_position 2564 alphabet 578
+     order membership_auc 0.50566 position_top1 0.35416 n_member 2286 n_position 2564 alphabet 578
+      both membership_auc 0.89500 position_top1 0.15260 n_member 2286 n_position 2564 alphabet 578
+  contains membership_auc 0.95906 position_top1 0.00208 n_member 2286 n_position 2564 alphabet 578
+  shuffled membership_auc 0.51116 position_top1 0.00402 n_member 2286 n_position 2564 alphabet 578

@@ -17,6 +17,8 @@ This is a C99 implementation of the object and embedding ideas in [think](https:
 
 [Sequence experiments](lab/seq/) give each phrase a distribution over next words. Run the integer C predictor or compare it with a small causal transformer.
 
+[Think on the clock](lab/race/) compares random and bitwise initialization on Bach chord changes and tests word definitions from Sudocode. Timings include embedding construction.
+
 ## Run it
 
 ```sh
