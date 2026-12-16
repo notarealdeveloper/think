@@ -1,5 +1,7 @@
 # Three words make a class
 
+[When should a string get a meaning of its own?](consistency/) compares all possible cuts, learns fragment operations from consistency and tests the residual against human judgments.
+
 What can we learn by writing definitions into a dictionary of 32,768-bit objects?
 
 The shortest interesting example uses three inputs, **violin, piano, guitar**. Form a new object by taking the bitwise majority. Remove every candidate that is a direct neighbor of any example or shares even one neighbor with it in the filtered dictionary graph. Among 121 eligible words in the demo, **clarinet** comes closest. Its code differs in 15,883 bits. A fair random pair differs in 16,384 on average. This example was chosen after looking at the results.

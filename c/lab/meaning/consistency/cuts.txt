@@ -1,0 +1,13 @@
+6063 test words, 12770 distinct oriented fragments
+assimilate left [(6, 'assimi', 'late', 2), (7, 'assimil', 'ate', 1)]
+assimilate right [(2, 'similate', 'as', 1), (3, 'imilate', 'ass', 0)]
+fragments with at least one XOR bit changed 3419
+left 109 mixed groups 60 fragments 532 items 727 comparisons
+base, translation, xor, shift margin 0.59147 0.67538 0.61348 0.66713
+equal weight per fragment 0.60696 0.66547 0.65036 0.52815
+right 185 mixed groups 92 fragments 1128 items 1882 comparisons
+base, translation, xor, shift margin 0.70271 0.71387 0.70191 0.6966
+equal weight per fragment 0.65781 0.6292 0.64672 0.59659
+both 294 mixed groups 152 fragments 1660 items 2609 comparisons
+base, translation, xor, shift margin 0.67171 0.70314 0.67727 0.68839
+equal weight per fragment 0.63774 0.64352 0.64816 0.56957

@@ -1,0 +1,35 @@
+Covered 3165 out of 8109
+SNAUT cosine sum vs human score 2526 0.29894
+view: whole cosine, negative squared residual, first retention, second retention
+identity -0.00171 0.00311 -0.01012 0.01355
+position 0.00988 0.01804 0.00013 0.05594
+complete on SNAUT subset 0.21856
+complete 0.23107 0.21481 0.28798 0.21178
+redacted 0.16853 0.10513 0.25608 0.12223
+redacted on SNAUT subset 0.17966
+average both ranks 0.30764
+nonisolated 3088 0.17995
+head family bootstrap 2.5 and 97.5 percentiles 0.11786 0.22065
+rating means by fifth from low agreement to high 53.87 56.33 59.88 61.24 61.83
+slots 316 large angular gap bottom-decile overlap 43 mean human transparency 54.563
+slots 316 large SSE bottom-decile overlap 35 mean human transparency 58.868
+slots 316 small angular gap bottom-decile overlap 24 mean human transparency 62.187
+random expected overlap 31.55
+within-word constituent order 0.56951 always right 0.64613
+illustrations: word, sum cosine, rank percentile, perceived transparency
+pineapple 0.01886 24.3 34.4
+snowball 0.07424 65.78 93.4
+blackbird 0.03037 34.34 80.3
+cupboard 0.03922 40.92 40.6
+blackboard -0.00333 4.39 78.7
+rainbow 0.02827 32.29 40.0
+breakfast 0.0035 10.24 49.3
+goldfish -0.00174 5.18 72.5
+sunflower 0.08335 70.33 62.0
+butterfly 0.01751 23.03 27.6
+firefly 0.03242 36.21 55.2
+greenhouse -0.00498 3.22 44.4
+honeymoon 0.00186 8.06 24.7
+sunrise 0.0988 76.68 92.6
+horseshoe 0.06665 61.36 89.4
+teaspoon 0.01788 23.41 70.7

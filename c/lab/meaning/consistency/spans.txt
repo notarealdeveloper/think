@@ -1,0 +1,27 @@
+span assimilate substrings and equivalent joins 55 165
+  a | ssimilate ·
+  as | similate right witnesses 1 ·
+  ass | imilate right witnesses 0 ·
+  assi | milate ·
+  assim | ilate ·
+  assimi | late left witnesses 2 ·
+  assimil | ate left witnesses 1 ·
+  assimila | te ·
+  assimilat | e ·
+span goldfish substrings and equivalent joins 36 84
+  g | oldfish ·
+  go | ldfish right witnesses 0 ·
+  gol | dfish ·
+  gold | fish literal SSE 97448 left witnesses 12 SSE 71505.2 right witnesses 140 SSE 64623.5 ·
+  goldf | ish ·
+  goldfi | sh ·
+  goldfis | h ·
+span unhappy substrings and equivalent joins 28 56
+  u | nhappy ·
+  un | happy left witnesses 2033 SSE 58083.6 ·
+  unh | appy ·
+  unha | ppy ·
+  unhap | py right witnesses 45 SSE 57011.3 ·
+  unhapp | y ·
+span not living substrings and equivalent joins 55 165
+No independent whole in this dictionary.

@@ -1,0 +1,15 @@
+source entries beginning not X 1211
+disjoint eligible training, test and other-prefix pairs 293 196 2323
+XOR mask, bits changed 684 involution verified True
+un- bit error %, copy, XOR, oracle XOR 44.93623 45.12887 44.65917
+un- SSE reflection 58853.3124, signs flipped 0.0001%
+||delta||^2 392.8125, invariant under shuffling training partners
+max |delta[j]| 0.46416
+set, n, direction%, smaller_degree%, baseline_SSE, translated_SSE, reduction%, mean_dot, shuffled_dot
+un 196 77.55 89.54 58898.8 58993.8 -0.1613 3318.6 186.9
+un oracle SSE reduction ceiling +0.8211%
+un changes after rounding to signs 0
+un_matched 160 75.00 88.44 58971.1 59074.9 -0.1761 3282.5 177.2
+control 160 55.62 86.88 61531.0 61894.7 -0.5911 2002.5 129.6
+matched: stronger directional margin for negative than control 73.75%
+examples [('able', 'unable'), ('abridged', 'unabridged'), ('absorbable', 'unabsorbable'), ('acceptable', 'unacceptable'), ('accomplished', 'unaccomplished'), ('accountable', 'unaccountable')]
