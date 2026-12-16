@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three words make a class · Think</title>
+<style>
+:root{--ink:#182b30;--paper:#f8f6ee;--line:#c8cdc2;--sea:#046b61;--red:#b43f19;--grey:#516266}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif;margin:auto;max-width:1050px;padding:26px clamp(15px,4vw,44px) 55px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{border-bottom:1px solid var(--ink);padding-bottom:12px}header,.k,small,code,button,.fig,.dist{font: 13px/1.4 ui-monospace,monospace}.k,header{letter-spacing:1.1px;text-transform:uppercase;color:var(--sea);font-weight:bold}h1,h2,h3{font-family:Georgia,serif;font-weight:500;margin:0;line-height:1.1}h1{font-size:clamp(33px,6vw,60px);letter-spacing:-1.8px;margin:25px 0 11px}h2{font-size:30px;margin:9px 0}h3{font-size:25px}p{margin:8px 0 15px;max-width:75ch;color:var(--grey)}.intro{font-size:17px;max-width:68ch}.controls{display:flex;gap:9px;margin:14px 0 11px;flex-wrap:wrap}button,select{cursor:pointer;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:5px;padding:7px}button:hover,button:focus,select:focus{border-color:var(--sea);background:#e5efe9}select{font-size:16px;font-weight:600;max-width:100%;padding:9px 4px}.controls select{flex:1;min-width:0;color:var(--sea);background:#fffef8}.panel{display:grid;grid-template-columns:1.18fr 1fr;gap:clamp(20px,4vw,46px);padding:20px 0 28px}.settings{padding-top:4px}label{display:block}label span{display:block}.options{margin:0 0 16px}.options select{width:100%}.tiny{font-size:13px;color:var(--grey)}input{accent-color:var(--sea);width:19px;height:19px;margin:1px 8px 0 0}.check{display:flex;align-items:start}.rank{margin:0;padding:0;list-style:none}.rank li{border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;padding:7px 0}.rank li:first-child{color:var(--sea);border-top:2px solid var(--sea)}.rank li:first-child b{font-size:25px}.rank b{font:500 20px Georgia;flex:1}.rank .dist{color:var(--grey);text-align:right}.rank small{font-size:11px}.pills{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}.more{border-top:1px solid var(--ink);padding:22px 0 8px}canvas{width:100%;display:block}.bits{background:#e8ebe4;margin-top:20px;padding:13px 13px 15px;border-radius:5px}.bits strong{color:var(--sea)}#matrix{height:100px;margin:8px auto 2px}#plot{height:240px}#detail{font-size:14px}#detail b{color:var(--sea)}.red{color:var(--red)}.legend{display:flex;gap:20px;font-size:14px;font-weight:600;color:var(--sea)}a{color:var(--sea)}.percent{font-size:26px;font-family:Georgia}footer{border-top:1px solid var(--line);padding:16px 0 0;margin-top:16px}.num{font:13px monospace;color:var(--grey)}@media(max-width:720px){.panel{grid-template-columns:1fr;gap:19px;padding-top:10px}.controls{gap:4px}.controls select{font-size:15px;padding-left:2px}.rank li{padding:6px 0}header{font-size:11px}.bits{margin-top:12px}h1{margin-top:22px}}
+</style>
+<header><span>think &nbsp; / &nbsp; 01 &nbsp; semantics</span><span>32,768 bits per word</span></header>
+<h1>Three words make a class</h1>
+<p class="intro">Pick three examples. Each bit gets one vote from each example. The result is a new vector that has no name and never appeared in the dictionary. What belongs near it?</p>
+<div class="panel">
+<section>
+<div class="k">01 &nbsp; Choose your examples</div>
+<div id="pick" class="controls"></div>
+<div class="pills" id="pills"></div>
+<div class="settings"><label class="options"><span class="tiny">Representation</span><select id="mode">
+<option>Four rounds, centered votes</option><option>Four rounds, simple majority</option><option>One round, centered votes</option><option>Word position alone</option>
+</select></label>
+<label class="check"><input type="checkbox" id="filter" checked><span><b>Remove shortcuts</b><span class="tiny">Exclude a candidate if it connects directly to any example or shares even one neighbor with it in the filtered graph.</span></span></label></div>
+<div class="bits"><strong>Watch the bits vote</strong><canvas id="matrix" aria-label="First 24 bits for three words and their majority"></canvas>
+<div class="tiny">The last row takes the majority of the three above. Only the first 24 of 32,768 bits are shown.</div></div>
+</section>
+<section aria-live="polite">
+<div class="row"><div class="k">02 &nbsp; Closest words</div><small id="count"></small></div>
+<p class="tiny">Ranked by the number of bits that disagree. Lower is closer.</p>
+<ol class="rank" id="output"></ol><p id="detail"></p>
+</section>
+</div>
+<section class="more"><div class="k">03 &nbsp; The experiment</div>
+<h2>When a dictionary rereads itself</h2>
+<p>Each word is connected to the words in its definition and the words that use it. Each round, it reads its neighbors’ bits. Centering asks whether a bit has more local support than its dictionary-wide share of votes.</p>
+<div class="legend"><span>● Centered votes</span><span class="red">● Simple majority</span></div>
+<canvas id="plot" aria-label="Same-category nearest neighbor rate by round with shortcuts excluded"></canvas>
+<p class="tiny">Percentage of words whose closest eligible neighbor belongs to the same human category. The chart uses all 192 eligible anchors among the 195 covered BLESS nouns, with shortcuts excluded, averaged over three random seeds. The explorer above uses one seed and a smaller selection of words. Class labels enter only after distances have been computed.</p>
+</section>
+<section class="more"><div class="k">04 &nbsp; A limit</div>
+<h2>What does “not” cost?</h2>
+<p>“Living, not dead” and “dead, not living” give identical unordered codes. Swapping them changes 8,150 bits of the positional representation. In Sudocode, the definition of a machine starts with “not living.” The association code still places it closer to life than a tree. Recovering the words and understanding their scope are separate jobs.</p></section>
+<footer class="tiny">Offline experiment · GCIDE definitions · BLESS evaluation · <a href="https://github.com/notarealdeveloper/think/tree/think-c/c/lab/meaning">Methods and source code</a>. Each menu choice selects a separate 32,768-bit representation. The shortcut filter always uses the same redacted content graph. The positional control itself was encoded from complete text.</footer>
+<script>
+const d=@@DATA@@;
+const $=id=>document.getElementById(id);
+const pick=[], presets={Music:['violin','piano','guitar'],Garden:['carrot','celery','potato'],Flight:['sparrow','vulture','eagle'],Mixed:['apple','table','lion']};
+const sorted=d.words.map((v,i)=>i).sort((a,b)=>d.words[a].localeCompare(d.words[b]));
+const tapes=d.bits.map(s=>{let a=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new Uint32Array(a.buffer)});
+for(let i=0;i<3;i++){let e=document.createElement('select');e.setAttribute('aria-label','Word '+(i+1));sorted.forEach(j=>e.add(new Option(d.words[j],j)));e.onchange=compute;pick.push(e);$('pick').append(e)}
+for(let [key,set] of Object.entries(presets)){let b=document.createElement('button');b.textContent=key;b.onclick=()=>load(set);$('pills').append(b)}
+function load(set){pick.forEach((p,i)=>p.value=d.words.indexOf(set[i]));compute()}
+function pop(x){x-=x>>>1&0x55555555;x=(x&0x33333333)+(x>>>2&0x33333333);return ((x+(x>>>4)&0xf0f0f0f)*0x1010101)>>>24}
+function frame(id){let c=$(id),w=c.clientWidth,h=c.clientHeight;c.width=2*w;c.height=2*h;let g=c.getContext('2d');g.scale(2,2);return [g,w,h]}
+function compute(){
+let choices=pick.map(e=>Number(e.value)),t=tapes[$('mode').selectedIndex],xx=choices.map(j=>t.subarray(j*1024,(j+1)*1024));
+let [a,b,c]=xx,p=new Uint32Array(1024);
+for(let i=0;i<p.length;i++) p[i]=(a[i]&b[i])|((a[i]^b[i])&c[i]);
+let eligible=sorted.filter(j=>choices.every(i=>i!==j&&(!$('filter').checked||d.far[i][j])));
+let out=eligible.map(j=>{let distance=0;for(let k=0;k<1024;k++)distance+=pop(p[k]^t[1024*j+k]);return [j,distance]}).sort((a,b)=>a[1]-b[1]);
+$('count').textContent=out.length+' eligible';
+$('output').replaceChildren();
+out.slice(0,7).forEach(([j,v],i)=>{let li=document.createElement('li');li.innerHTML='<span class="num">0'+(i+1)+'</span><b>'+d.words[j]+'</b><small>'+d.categories[j]+'</small><span class="dist">'+v.toLocaleString('en-US')+'</span>';$('output').append(li)});
+$('detail').innerHTML=out.length?'The prototype agrees with <b>'+d.words[out[0][0]]+'</b> on '+(32768-out[0][1]).toLocaleString('en-US')+' bits. A random pair averages 16,384.':'No eligible candidate. Try other examples.';
+let [g,w,h]=frame('matrix');g.font='12px system-ui';let z=(w-90)/24;
+xx.concat([p]).forEach((row,i)=>{g.fillStyle='#182b30';g.fillText(i<3?d.words[choices[i]]:'Majority',0,15+25*i,84);for(let j=0;j<24;j++){g.fillStyle=(row[0]>>>j)&1?(i===3?'#b43f19':'#046b61'):'#c9d3cd';g.fillRect(90+j*z,3+25*i,z-1.2,15)}})
+}
+function plot(){
+let [g,w,h]=frame('plot'),X=i=>36+i*(w-94)/7,Y=y=>h-44-y*(h-62)/50;
+g.font='12px system-ui';
+for(let t=0;t<=50;t+=10){g.fillStyle='#516266';g.fillText(t+'%',1,Y(t)+4);g.fillStyle='#c8cdc2';g.fillRect(X(0),Y(t),w-94,1)}
+for(let i=0;i<8;i++){g.fillStyle='#516266';g.fillText(i+1,X(i)-4,h-24)}
+g.fillText('Rounds',w/2-33,h-4);
+[[d.center,'#046b61'],[d.depths,'#b43f19']].forEach(([v,col])=>{g.fillStyle=col;g.strokeStyle=col;g.lineWidth=2.5;g.beginPath();v.forEach((y,i)=>g.lineTo(X(i),Y(y)));g.stroke();v.forEach((y,i)=>{g.beginPath();g.arc(X(i),Y(y),3.5,0,7);g.fill()});g.fillText(v[7].toFixed(1)+'%',X(7)+8,Y(v[7])+3)})
+}
+$('mode').onchange=compute;$('filter').onchange=compute;window.onresize=()=>{compute();plot()};load(presets.Music);plot();
+</script></html>

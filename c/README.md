@@ -13,6 +13,8 @@ In the first field, 23 and 0 are neighbors. In the second, they're almost as far
 
 This is a C99 implementation of the object and embedding ideas in [think](https://github.com/notarealdeveloper/think). The library uses integer operations, caller-owned storage and two standard headers, `stdint.h` and `stddef.h`. No heap, floats, training pass, runtime dependencies or global registry.
 
+[Three words make a class](lab/meaning/) writes an entire dictionary into 32,768-bit rows and tests what the resulting geometry says about synonyms, classes and negation.
+
 [Filesystem experiments](lab/) test what happens when these objects initialize transformer token embeddings, how far an integer lookup can go without training, and when a plain hash table wins.
 
 [Sequence experiments](lab/seq/) give each phrase a distribution over next words. Run the integer C predictor or compare it with a small causal transformer.

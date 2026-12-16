@@ -1,0 +1,10 @@
+set & get seconds 0.00012
+sudo bytes per word 4096
+readback 2564 728 1.0 mean reciprocal rank 1.0
+machine vs life 0.21826171875
+computer vs life 0.15120442708333334
+tree vs life 0.07991536458333333
+set & get seconds 0.04145
+webster bytes per word 4096
+readback 256 133834 0.910156 mean reciprocal rank 0.918968
+semantic channels only {'toefl': np.float64(32.0), 'sim': 0.415933492707215, 'far_sim': 0.43019528282018293, 'class_auc': np.float64(0.8319878313263465), 'nearest': np.float64(0.7025641025641025), 'anchors': np.float64(195.0), 'far_auc': np.float64(0.7853019948165415), 'far_nearest': np.float64(0.390625), 'far_anchors': np.float64(192.0), 'traits_rho': 0.22206234203895128, 'traits_auc': np.float64(0.762057208275903)}
