@@ -2,6 +2,8 @@
 
 Take the same [causal decoder](../seq/transformer.py) and the same batches in the same order. Start the clock **before** building the token embeddings. Does a code that says something about the object beat a random one on the next item in a sequence?
 
+[What can change about coffee?](retention/) tests whether a trained word can still answer questions about its own definition.
+
 The answer depended on the object. For a Bach chord, pitch and register bought a large reduction in loss and the advantage survived an input-only test. For a word in [Sudocode](WORDS.md), encoding the words in its definition bought much less.
 
 ## Which chord comes next?

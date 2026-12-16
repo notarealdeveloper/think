@@ -2,6 +2,8 @@
 
 [Sudocode](https://github.com/the-book-of-us/sudocode/tree/b4390e3f7cf1fe66ac8d50e6d7708351a16a1977/usr/share/dict) defines *had* as *have in past*, *made* as *make in past* and *got* as *get in past*. None of these needs a tense tag. The positions of the common words are informative.
 
+[What can change about coffee?](retention/) tests whether a trained word can still answer questions about its own definition.
+
 ## What was added
 
 We read 741 Markdown files under usr/share/dict, excluding the alphabet subtree and README. The [parser](dictionary.py) discards the brackets, paths, field labels and punctuation surrounding wiki links. It uses the displayed name if present, lowercases and splits on whitespace. We append multiple senses in source order, including repeated words. Files with the same lowercase basename concatenate in path order. We do not expand definitions recursively. There are 480 distinct headwords with usable links, containing 2,564 positions and 578 distinct component symbols. Empty atomic entries keep their random codes.
