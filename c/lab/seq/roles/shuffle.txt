@@ -1,0 +1,3 @@
+austen kept 15 of 3602 ppl 110.0590 novel2 127.5849 top1 17.760%
+shake kept 14 of 4096 ppl 119.4152 novel2 136.6176 top1 15.348%
+torah kept 12 of 2838 ppl 65.1280 novel2 92.5839 top1 24.583%

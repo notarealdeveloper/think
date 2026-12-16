@@ -1,0 +1,9 @@
+data/austen heads=2 fit_us=709639 live_bytes=34452760
+calibration_us=11221789
+tokens=14493 hits=2982 bits_Q16=412210 predict_us=3296217
+data/shake heads=2 fit_us=1129913 live_bytes=68493168
+calibration_us=20668342
+tokens=25359 hits=5526 bits_Q16=415440 predict_us=5896327
+data/torah heads=2 fit_us=524143 live_bytes=34231592
+calibration_us=10185880
+tokens=18049 hits=5399 bits_Q16=341224 predict_us=3301855

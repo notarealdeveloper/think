@@ -1,0 +1,78 @@
+causality, probability mass and finite differences passed
+austen seed=19 V=3602 role_setup_s=2.0481
+random   early  step=  32 fit_s=  0.847 valid n=14493 bits=7.988401 ppl=253.950 hit=10.778% test n=14493 bits=8.044413 ppl=264.003 hit=10.495%
+roles    early  step=  32 fit_s=  0.794 valid n=14493 bits=7.721416 ppl=211.046 hit=12.151% test n=14493 bits=7.798124 ppl=222.571 hit=11.730%
+shuffled early  step=  32 fit_s=  0.820 valid n=14493 bits=8.008483 ppl=257.510 hit=11.150% test n=14493 bits=8.065594 ppl=267.908 hit=10.957%
+same batches and generator states 392498181b22d9e206a53b5b8af2e12fbef3d022cbcfa50e73d3e12443cf579d
+austen seed=20 V=3602 role_setup_s=0.0039
+random   early  step=  32 fit_s=  0.890 valid n=14493 bits=7.962216 ppl=249.382 hit=11.323% test n=14493 bits=8.023431 ppl=260.192 hit=10.895%
+roles    early  step=  32 fit_s=  0.607 valid n=14493 bits=7.706287 ppl=208.845 hit=11.895% test n=14493 bits=7.782042 ppl=220.104 hit=11.868%
+shuffled early  step=  32 fit_s=  0.765 valid n=14493 bits=7.988176 ppl=253.910 hit=10.764% test n=14493 bits=8.038557 ppl=262.934 hit=10.288%
+same batches and generator states 2d2ee93b14d76dc31bf5eee3fa2be6fcc8f54c8eb68999e2a098458ebb0a9351
+austen seed=21 V=3602 role_setup_s=0.0037
+random   early  step=  32 fit_s=  0.649 valid n=14493 bits=7.966014 ppl=250.040 hit=10.591% test n=14493 bits=8.032373 ppl=261.809 hit=9.936%
+roles    early  step=  32 fit_s=  0.903 valid n=14493 bits=7.727672 ppl=211.964 hit=12.296% test n=14493 bits=7.799290 ppl=222.751 hit=11.688%
+shuffled early  step=  32 fit_s=  0.816 valid n=14493 bits=7.950919 ppl=247.437 hit=10.729% test n=14493 bits=8.016637 ppl=258.969 hit=10.405%
+same batches and generator states 3559debcdcf366be8a532ec150ac1945b37156043340fae7b9a0db7a5bea391d
+austen seed=22 V=3602 role_setup_s=0.0038
+random   early  step=  32 fit_s=  0.912 valid n=14493 bits=7.967960 ppl=250.377 hit=10.433% test n=14493 bits=8.041138 ppl=263.405 hit=9.998%
+roles    early  step=  32 fit_s=  0.907 valid n=14493 bits=7.752944 ppl=215.709 hit=11.688% test n=14493 bits=7.837074 ppl=228.662 hit=11.192%
+shuffled early  step=  32 fit_s=  0.795 valid n=14493 bits=8.013801 ppl=258.461 hit=10.515% test n=14493 bits=8.059357 ppl=266.752 hit=10.205%
+same batches and generator states c907bc92c53dff39eb0783493f8b9cb7f38a0dd9dc1c6168ab45f84922760c7c
+austen seed=23 V=3602 role_setup_s=0.0037
+random   early  step=  32 fit_s=  0.897 valid n=14493 bits=7.968708 ppl=250.507 hit=11.640% test n=14493 bits=8.038474 ppl=262.919 hit=11.205%
+roles    early  step=  32 fit_s=  0.727 valid n=14493 bits=7.740448 ppl=213.849 hit=11.702% test n=14493 bits=7.845512 ppl=230.003 hit=11.143%
+shuffled early  step=  32 fit_s=  0.872 valid n=14493 bits=7.978968 ppl=252.295 hit=10.971% test n=14493 bits=8.049985 ppl=265.025 hit=10.281%
+same batches and generator states d2c5e8b2a4a614aa6b4addcf68f64cbd43110c05c25a6edcc893d8824686f1cc
+causality, probability mass and finite differences passed
+shake seed=19 V=4096 role_setup_s=3.4678
+random   early  step=  32 fit_s=  0.860 valid n=25358 bits=7.982460 ppl=252.907 hit=11.298% test n=25359 bits=7.660214 ppl=202.281 hit=11.420%
+roles    early  step=  32 fit_s=  0.956 valid n=25358 bits=7.742498 ppl=214.153 hit=13.282% test n=25359 bits=7.505959 ppl=181.769 hit=13.660%
+shuffled early  step=  32 fit_s=  0.732 valid n=25358 bits=8.008004 ppl=257.424 hit=10.403% test n=25359 bits=7.714400 ppl=210.023 hit=11.227%
+same batches and generator states c997a430d92098ca1090dfff8e65b5721cfb9d270b8de48bb9bbb4b6f99f44d1
+shake seed=20 V=4096 role_setup_s=0.0050
+random   early  step=  32 fit_s=  0.795 valid n=25358 bits=7.977433 ppl=252.027 hit=11.602% test n=25359 bits=7.703963 ppl=208.509 hit=12.386%
+roles    early  step=  32 fit_s=  0.917 valid n=25358 bits=7.835545 ppl=228.420 hit=11.649% test n=25359 bits=7.620925 ppl=196.846 hit=11.396%
+shuffled early  step=  32 fit_s=  1.029 valid n=25358 bits=7.992821 ppl=254.729 hit=10.805% test n=25359 bits=7.714218 ppl=209.996 hit=11.574%
+same batches and generator states 5823749de4d58bc823ea1376e7b19768e78003ba63611160e0720d9bf9d2bb7c
+shake seed=21 V=4096 role_setup_s=0.0043
+random   early  step=  32 fit_s=  0.893 valid n=25358 bits=7.999658 ppl=255.939 hit=10.924% test n=25359 bits=7.702911 ppl=208.357 hit=11.440%
+roles    early  step=  32 fit_s=  0.910 valid n=25358 bits=7.780145 ppl=219.815 hit=13.104% test n=25359 bits=7.521109 ppl=183.687 hit=15.541%
+shuffled early  step=  32 fit_s=  0.883 valid n=25358 bits=8.032916 ppl=261.908 hit=9.804% test n=25359 bits=7.734601 ppl=212.984 hit=10.647%
+same batches and generator states 6c47769ea2c1411abc29c1f4c19a7684e02b24e103f86af9cf91825ebb4528d2
+shake seed=22 V=4096 role_setup_s=0.0031
+random   early  step=  32 fit_s=  0.804 valid n=25358 bits=8.038007 ppl=262.834 hit=10.107% test n=25359 bits=7.735643 ppl=213.138 hit=10.793%
+roles    early  step=  32 fit_s=  0.717 valid n=25358 bits=7.812677 ppl=224.828 hit=11.736% test n=25359 bits=7.586391 ppl=192.190 hit=11.219%
+shuffled early  step=  32 fit_s=  0.863 valid n=25358 bits=7.980031 ppl=252.481 hit=10.513% test n=25359 bits=7.698992 ppl=207.791 hit=12.836%
+same batches and generator states a48e2ccede91a32ae7b507af88b2d9f20ad0414b706c58abfaaae36f646c9172
+shake seed=23 V=4096 role_setup_s=0.0034
+random   early  step=  32 fit_s=  0.735 valid n=25358 bits=8.012677 ppl=258.259 hit=10.498% test n=25359 bits=7.722182 ppl=211.158 hit=11.459%
+roles    early  step=  32 fit_s=  0.709 valid n=25358 bits=7.768849 ppl=218.100 hit=12.146% test n=25359 bits=7.533044 ppl=185.213 hit=14.275%
+shuffled early  step=  32 fit_s=  0.720 valid n=25358 bits=8.048218 ppl=264.701 hit=9.019% test n=25359 bits=7.771231 ppl=218.461 hit=10.004%
+same batches and generator states ba23344f9cd495344a863c94d9f7ac643e6fa337eaf6beb5bc85cab71a54922a
+causality, probability mass and finite differences passed
+torah seed=19 V=2838 role_setup_s=1.4794
+random   early  step=  32 fit_s=  0.518 valid n=18048 bits=7.448892 ppl=174.719 hit=20.224% test n=18049 bits=7.458718 ppl=175.913 hit=18.749%
+roles    early  step=  32 fit_s=  0.649 valid n=18048 bits=7.212342 ppl=148.297 hit=21.033% test n=18049 bits=7.251438 ppl=152.370 hit=18.688%
+shuffled early  step=  32 fit_s=  0.691 valid n=18048 bits=7.492552 ppl=180.087 hit=18.207% test n=18049 bits=7.498342 ppl=180.811 hit=15.873%
+same batches and generator states 3896a5b7d0789a1a637d61d45b69ce4131da480eab56b98d16a63c633b1db62d
+torah seed=20 V=2838 role_setup_s=0.0034
+random   early  step=  32 fit_s=  0.713 valid n=18048 bits=7.460352 ppl=176.112 hit=18.977% test n=18049 bits=7.451937 ppl=175.088 hit=17.369%
+roles    early  step=  32 fit_s=  0.690 valid n=18048 bits=7.176571 ppl=144.665 hit=21.565% test n=18049 bits=7.220941 ppl=149.183 hit=18.644%
+shuffled early  step=  32 fit_s=  0.713 valid n=18048 bits=7.476811 ppl=178.133 hit=18.922% test n=18049 bits=7.445371 ppl=174.293 hit=16.411%
+same batches and generator states 81c4e6d07a7339412d7f940fbe08772a94eb62b7c62df5087bb0e788e6f561a9
+torah seed=21 V=2838 role_setup_s=0.0034
+random   early  step=  32 fit_s=  0.712 valid n=18048 bits=7.422697 ppl=171.575 hit=19.204% test n=18049 bits=7.423270 ppl=171.643 hit=17.264%
+roles    early  step=  32 fit_s=  0.732 valid n=18048 bits=7.145996 ppl=141.631 hit=21.703% test n=18049 bits=7.238126 ppl=150.971 hit=18.959%
+shuffled early  step=  32 fit_s=  0.734 valid n=18048 bits=7.470237 ppl=177.323 hit=19.060% test n=18049 bits=7.493151 ppl=180.162 hit=16.566%
+same batches and generator states 4e6cfa91ce2b7413f3162ab2eeefeb14d8697631496d44f88ac0025d747a8d86
+torah seed=22 V=2838 role_setup_s=0.0036
+random   early  step=  32 fit_s=  0.769 valid n=18048 bits=7.409742 ppl=170.041 hit=19.359% test n=18049 bits=7.414835 ppl=170.643 hit=17.774%
+roles    early  step=  32 fit_s=  0.574 valid n=18048 bits=7.180298 ppl=145.039 hit=20.656% test n=18049 bits=7.237933 ppl=150.951 hit=17.779%
+shuffled early  step=  32 fit_s=  0.705 valid n=18048 bits=7.455580 ppl=175.531 hit=19.454% test n=18049 bits=7.473628 ppl=177.740 hit=17.236%
+same batches and generator states 0b37a85458740bd65d4af8f8dcdfa6ca663c7b32d6734cfb3058f2dce64ca6d7
+torah seed=23 V=2838 role_setup_s=0.0036
+random   early  step=  32 fit_s=  0.724 valid n=18048 bits=7.453691 ppl=175.301 hit=17.448% test n=18049 bits=7.442602 ppl=173.959 hit=15.918%
+roles    early  step=  32 fit_s=  0.542 valid n=18048 bits=7.175337 ppl=144.541 hit=20.617% test n=18049 bits=7.218191 ppl=148.899 hit=18.455%
+shuffled early  step=  32 fit_s=  0.708 valid n=18048 bits=7.402320 ppl=169.169 hit=18.595% test n=18049 bits=7.402418 ppl=169.180 hit=16.943%
+same batches and generator states 30b8bb3f4ef0efe966d028d5bb4e28e7cebc3a751f181806166a9d01a4d9343b

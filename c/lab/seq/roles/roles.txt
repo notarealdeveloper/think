@@ -1,0 +1,36 @@
+Dense reference checks passed.
+austen V 3602
+fit_cpu_s 3.1771 packed_arrays_bytes 59381802
+eval_cpu_s 7.9940
+valid         n= 14493 bits=6.204000 ppl=73.7208 hit=19.8786%
+novel pair    n=  2894 bits=6.167122 ppl=71.8603 hit=19.7650%
+known target  n= 14056 bits=6.235824 ppl=75.3651 hit=19.6144%
+eval_cpu_s 8.4959
+test          n= 14493 bits=6.332018 ppl=80.5615 hit=19.6716%
+novel pair    n=  3154 bits=6.340665 ppl=81.0458 hit=18.6430%
+known target  n= 14012 bits=6.376822 ppl=83.1026 hit=19.2335%
+untrained IDs n= 14493 bits=6.803839 ppl=111.7274 hit=18.7815%
+Dense reference checks passed.
+shake V 4096
+fit_cpu_s 5.2047 packed_arrays_bytes 101280184
+eval_cpu_s 17.9269
+valid         n= 25358 bits=6.645424 ppl=100.1087 hit=17.3318%
+novel pair    n=  4953 bits=6.739065 ppl=106.8220 hit=14.3953%
+known target  n= 23341 bits=6.832924 ppl=114.0027 hit=15.6806%
+eval_cpu_s 17.7736
+test          n= 25359 bits=6.608418 ppl=97.5736 hit=16.7278%
+novel pair    n=  4680 bits=6.604847 ppl=97.3323 hit=15.4487%
+known target  n= 22391 bits=6.840612 ppl=114.6118 hit=14.8899%
+untrained IDs n= 25359 bits=6.889042 ppl=118.5246 hit=18.0922%
+Dense reference checks passed.
+torah V 2838
+fit_cpu_s 2.6331 packed_arrays_bytes 47593076
+eval_cpu_s 8.3717
+valid         n= 18048 bits=5.404681 ppl=42.3615 hit=29.6820%
+novel pair    n=  2450 bits=5.783161 ppl=55.0687 hit=23.3469%
+known target  n= 17453 bits=5.399259 ppl=42.2026 hit=30.1495%
+eval_cpu_s 8.5232
+test          n= 18049 bits=5.641990 ppl=49.9354 hit=25.9460%
+novel pair    n=  2735 bits=5.874317 ppl=58.6605 hit=21.2797%
+known target  n= 17384 bits=5.639789 ppl=49.8592 hit=26.4611%
+untrained IDs n= 18049 bits=5.976859 ppl=62.9816 hit=25.9627%

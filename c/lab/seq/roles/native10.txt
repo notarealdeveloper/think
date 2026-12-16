@@ -1,0 +1,9 @@
+../data/austen heads=10 V=3602 bytes=118400668 fit_cpu_us=3919003
+valid n=14493 hits=2879 mean_bits_Q16=406657 eval_cpu_us=4104974
+test n=14493 hits=2819 mean_bits_Q16=415509 eval_cpu_us=4331388
+../data/shake heads=10 V=4096 bytes=169229160 fit_cpu_us=6049129
+valid n=25358 hits=4410 mean_bits_Q16=435463 eval_cpu_us=9355542
+test n=25359 hits=4239 mean_bits_Q16=433045 eval_cpu_us=10104747
+../data/torah heads=10 V=2838 bytes=84608260 fit_cpu_us=2466436
+valid n=18048 hits=5326 mean_bits_Q16=353590 eval_cpu_us=5001320
+test n=18049 hits=4685 mean_bits_Q16=369636 eval_cpu_us=4588962

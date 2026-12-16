@@ -15,6 +15,8 @@ This is a C99 implementation of the object and embedding ideas in [think](https:
 
 [Filesystem experiments](lab/) test what happens when these objects initialize transformer token embeddings, how far an integer lookup can go without training, and when a plain hash table wins.
 
+[Sequence experiments](lab/seq/) give each phrase a distribution over next words. Run the integer C predictor or compare it with a small causal transformer.
+
 ## Run it
 
 ```sh

@@ -1,0 +1,64 @@
+Direct count checks passed.
+shake V 4096 sizes 202874 25359 25360
+1 gram  fit_cpu_s 0.0104  packed_arrays_bytes 32768
+  valid  n 25358  bits 8.113308  ppl 276.9166  hit_pct 7.5243  eval_cpu_s 0.1172
+  test   n 25359  bits 7.794853  ppl 222.0673  hit_pct 8.1746  eval_cpu_s 0.0772
+  new2          n 4680  bits 7.573672  ppl 190.5033  hit_pct 9.6368
+  known-target  n 22391  bits 8.230765  ppl 300.4050  hit_pct 9.2582
+2 gram  fit_cpu_s 0.0161  packed_arrays_bytes 786920
+  valid  n 25358  bits 6.982154  ppl 126.4264  hit_pct 15.6124  eval_cpu_s 0.4336
+  test   n 25359  bits 6.944788  ppl 123.1940  hit_pct 14.8468  eval_cpu_s 0.4551
+  new2          n 4680  bits 6.955771  ppl 124.1354  hit_pct 14.7009
+  known-target  n 22391  bits 7.223338  ppl 149.4312  hit_pct 13.5144
+3 gram  fit_cpu_s 0.0382  packed_arrays_bytes 3859824
+  valid  n 25358  bits 6.879752  ppl 117.7638  hit_pct 16.7442  eval_cpu_s 0.5553
+  test   n 25359  bits 6.804885  ppl 111.8084  hit_pct 16.1560  eval_cpu_s 0.5198
+  new2          n 4680  bits 6.962185  ppl 124.6885  hit_pct 15.3419
+  known-target  n 22391  bits 7.065379  ppl 133.9340  hit_pct 14.9435
+5 gram  fit_cpu_s 0.1153  packed_arrays_bytes 15850988
+  valid  n 25358  bits 6.874845  ppl 117.3639  hit_pct 16.7442  eval_cpu_s 0.7203
+  test   n 25359  bits 6.806248  ppl 111.9141  hit_pct 15.8169  eval_cpu_s 0.7389
+  new2          n 4680  bits 6.962185  ppl 124.6885  hit_pct 15.3419
+  known-target  n 22391  bits 7.065894  ppl 133.9819  hit_pct 14.5460
+austen V 3602 sizes 115950 14494 14494
+1 gram  fit_cpu_s 0.0058  packed_arrays_bytes 28816
+  valid  n 14493  bits 8.222689  ppl 298.7280  hit_pct 6.6584  eval_cpu_s 0.0567
+  test   n 14493  bits 8.265682  ppl 307.7644  hit_pct 6.4583  eval_cpu_s 0.0554
+  new2          n 3154  bits 7.866415  ppl 233.3603  hit_pct 8.6557
+  known-target  n 14012  bits 8.356865  ppl 327.8439  hit_pct 6.6800
+2 gram  fit_cpu_s 0.0109  packed_arrays_bytes 522252
+  valid  n 14493  bits 6.628484  ppl 98.9402  hit_pct 17.7258  eval_cpu_s 0.1363
+  test   n 14493  bits 6.779014  ppl 109.8213  hit_pct 17.0841  eval_cpu_s 0.1539
+  new2          n 3154  bits 6.707487  ppl 104.5092  hit_pct 17.7552
+  known-target  n 14012  bits 6.838511  ppl 114.4450  hit_pct 16.5572
+3 gram  fit_cpu_s 0.0193  packed_arrays_bytes 2354862
+  valid  n 14493  bits 6.440338  ppl 86.8430  hit_pct 20.2029  eval_cpu_s 0.2002
+  test   n 14493  bits 6.617511  ppl 98.1904  hit_pct 19.3680  eval_cpu_s 0.1983
+  new2          n 3154  bits 6.689206  ppl 103.1933  hit_pct 17.6918
+  known-target  n 14012  bits 6.668225  ppl 101.7035  hit_pct 19.3192
+5 gram  fit_cpu_s 0.0364  packed_arrays_bytes 9181978
+  valid  n 14493  bits 6.428269  ppl 86.1195  hit_pct 20.3202  eval_cpu_s 0.3445
+  test   n 14493  bits 6.605604  ppl 97.3834  hit_pct 19.3818  eval_cpu_s 0.3096
+  new2          n 3154  bits 6.689206  ppl 103.1933  hit_pct 17.6918
+  known-target  n 14012  bits 6.656103  ppl 100.8525  hit_pct 19.3477
+torah V 2838 sizes 144394 18049 18050
+1 gram  fit_cpu_s 0.0050  packed_arrays_bytes 22704
+  valid  n 18048  bits 7.849474  ppl 230.6361  hit_pct 7.5742  eval_cpu_s 0.0546
+  test   n 18049  bits 7.820356  ppl 226.0277  hit_pct 6.3771  eval_cpu_s 0.0563
+  new2          n 2735  bits 7.516879  ppl 183.1496  hit_pct 6.2157
+  known-target  n 17384  bits 7.865516  ppl 233.2149  hit_pct 6.6210
+2 gram  fit_cpu_s 0.0117  packed_arrays_bytes 385984
+  valid  n 18048  bits 5.965538  ppl 62.4893  hit_pct 24.9391  eval_cpu_s 0.1692
+  test   n 18049  bits 6.145213  ppl 70.7772  hit_pct 22.3891  eval_cpu_s 0.1443
+  new2          n 2735  bits 6.206594  ppl 73.8535  hit_pct 20.9872
+  known-target  n 17384  bits 6.145785  ppl 70.8053  hit_pct 23.2398
+3 gram  fit_cpu_s 0.0138  packed_arrays_bytes 1794386
+  valid  n 18048  bits 5.605547  ppl 48.6898  hit_pct 28.7733  eval_cpu_s 0.2248
+  test   n 18049  bits 5.877203  ppl 58.7780  hit_pct 25.4197  eval_cpu_s 0.2157
+  new2          n 2735  bits 6.137617  ppl 70.4055  hit_pct 22.3766
+  known-target  n 17384  bits 5.872496  ppl 58.5865  hit_pct 26.1562
+5 gram  fit_cpu_s 0.0415  packed_arrays_bytes 8075548
+  valid  n 18048  bits 5.469832  ppl 44.3183  hit_pct 31.1004  eval_cpu_s 0.3215
+  test   n 18049  bits 5.798273  ppl 55.6486  hit_pct 26.2840  eval_cpu_s 0.3601
+  new2          n 2735  bits 6.137617  ppl 70.4055  hit_pct 22.3766
+  known-target  n 17384  bits 5.795293  ppl 55.5337  hit_pct 26.9040

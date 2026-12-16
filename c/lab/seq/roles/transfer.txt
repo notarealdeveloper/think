@@ -1,0 +1,12 @@
+austen 1978
+have been as frivolous -> as
+kn ppl 184.8753 hit 12.8413% example p 0.006394 top manner
+roles ppl 141.7058 hit 12.4368% example p 0.245226 top as
+shake 2217
+and yet as heavy -> as
+kn ppl 321.7273 hit 7.3072% example p 0.003427 top <unk>
+roles ppl 247.3828 hit 5.9540% example p 0.199777 top as
+torah 1831
+in all the works -> of
+kn ppl 110.3316 hit 17.1491% example p 0.014890 top ,
+roles ppl 90.6522 hit 15.3468% example p 0.572020 top of

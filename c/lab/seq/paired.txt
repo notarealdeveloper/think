@@ -1,0 +1,16 @@
+Paired circular blocks, seed 20261216 draws 10000
+Mean bits/token A minus B. Negative favors A. 95% percentile intervals.
+One fixed stream per corpus. No refitting or significance claims.
+corpus n field A B delta lo512 hi512 lo1024 hi1024
+shake 25359 bits literal+roles transformer +0.007242 -0.011502 +0.026113 -0.013986 +0.029130
+shake 25359 bits literal+roles+transformer literal+transformer -0.053861 -0.060505 -0.047293 -0.060912 -0.046599
+shake 25359 base literal+roles literal -0.227511 -0.243434 -0.211366 -0.246274 -0.208763
+shake 25359 base literal+roles+transformer literal+transformer -0.047759 -0.054890 -0.040554 -0.055864 -0.039136
+austen 14493 bits literal+roles transformer -0.026224 -0.052438 -0.000184 -0.053041 -0.001851
+austen 14493 bits literal+roles+transformer literal+transformer -0.084312 -0.093602 -0.075443 -0.092885 -0.076341
+austen 14493 base literal+roles literal -0.305041 -0.322429 -0.287513 -0.320787 -0.288568
+austen 14493 base literal+roles+transformer literal+transformer -0.086506 -0.096504 -0.076859 -0.095594 -0.077148
+torah 18049 bits literal+roles transformer +0.031178 -0.002679 +0.063480 -0.003961 +0.064172
+torah 18049 bits literal+roles+transformer literal+transformer -0.043289 -0.050334 -0.036310 -0.050354 -0.035827
+torah 18049 base literal+roles literal -0.231962 -0.250282 -0.213359 -0.251742 -0.212589
+torah 18049 base literal+roles+transformer literal+transformer -0.051425 -0.059857 -0.043415 -0.059851 -0.043323

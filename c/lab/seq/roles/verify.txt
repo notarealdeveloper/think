@@ -1,0 +1,6 @@
+austen valid 14493 ppl 80.7978 hit 18.1743% max_mass_error 4.12e-06
+austen test 14493 ppl 88.3258 hit 18.2778% max_mass_error 4.1e-06
+shake valid 25358 ppl 107.8776 hit 16.3972% max_mass_error 4.7e-06
+shake test 25359 ppl 104.6928 hit 15.8800% max_mass_error 4.53e-06
+torah valid 18048 ppl 46.8093 hit 27.9034% max_mass_error 3.23e-06
+torah test 18049 ppl 54.1693 hit 24.7161% max_mass_error 3.23e-06

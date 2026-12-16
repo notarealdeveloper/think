@@ -1,0 +1,99 @@
+
+ austen
+integer order 5 fit_s 0.1199 rows 350369 allocated_bytes 16777416
+valid read_s 1.5370 ppl 86.1193 hit 20.3271
+test read_s 1.6250 ppl 97.3821 hit 19.3818
+literal weights [1.]
+valid base   ppl   86.119  bits 6.42827  hit 20.327%
+fit+apply_s 0.232 fit+apply_s 0.268 fit+apply_s 0.305
+test base    ppl   97.382  bits 6.60558  hit 19.382% novel2 103.193 known 100.851
+ 0.1252s reliability  ppl   95.734  bits 6.58096  hit 19.589% novel2 99.452 known 99.522
+ 0.1452s recent       ppl   92.720  bits 6.53481  hit 20.017% novel2 96.385 known 96.621
+ 0.1418s context      ppl   91.725  bits 6.51925  hit 20.196% novel2 95.897 known 95.638
+literal+roles weights [0.29 0.71]
+valid base   ppl   71.394  bits 6.15774  hit 21.079%
+fit+apply_s 0.237 fit+apply_s 0.264 fit+apply_s 0.287
+test base    ppl   78.823  bits 6.30054  hit 20.534% novel2 79.322 known 81.275
+ 0.1259s reliability  ppl   77.356  bits 6.27344  hit 20.458% novel2 76.360 known 79.932
+ 0.1323s recent       ppl   75.022  bits 6.22925  hit 20.776% novel2 74.309 known 77.678
+ 0.1292s context      ppl   74.399  bits 6.21721  hit 20.845% novel2 73.749 known 77.064
+transformer weights [1.]
+valid base   ppl   74.585  bits 6.22082  hit 20.431%
+fit+apply_s 0.242 fit+apply_s 0.336 fit+apply_s 0.289
+test base    ppl   81.339  bits 6.34587  hit 20.120% novel2 86.557 known 83.559
+ 0.1328s reliability  ppl   78.675  bits 6.29784  hit 20.341% novel2 81.362 known 81.307
+ 0.1381s recent       ppl   77.163  bits 6.26984  hit 20.513% novel2 80.156 known 79.871
+ 0.1434s context      ppl   75.764  bits 6.24343  hit 20.644% novel2 77.728 known 78.471
+literal+transformer weights [0.35 0.65]
+valid base   ppl   67.262  bits 6.07172  hit 21.507%
+fit+apply_s 0.236 fit+apply_s 0.259 fit+apply_s 0.287
+test base    ppl   74.106  bits 6.21152  hit 20.831% novel2 77.351 known 76.120
+ 0.1369s reliability  ppl   73.265  bits 6.19504  hit 20.789% novel2 75.815 known 75.538
+ 0.1371s recent       ppl   71.708  bits 6.16407  hit 21.279% novel2 74.416 known 74.087
+ 0.1274s context      ppl   71.277  bits 6.15537  hit 21.348% novel2 73.936 known 73.669
+
+ shake
+integer order 5 fit_s 0.0940 rows 606772 allocated_bytes 33554632
+valid read_s 3.4083 ppl 117.3580 hit 16.7482
+test read_s 3.5078 ppl 111.9081 hit 15.8169
+literal weights [1.]
+valid base   ppl  117.358  bits 6.87477  hit 16.748%
+fit+apply_s 0.453 fit+apply_s 0.566 fit+apply_s 0.577
+test base    ppl  111.908  bits 6.80617  hit 15.817% novel2 124.686 known 133.975
+ 0.2469s reliability  ppl  103.774  bits 6.69730  hit 16.621% novel2 113.909 known 133.136
+ 0.2892s recent       ppl   94.788  bits 6.56663  hit 17.725% novel2 104.852 known 124.866
+ 0.2847s context      ppl   89.785  bits 6.48841  hit 21.330% novel2 103.562 known 120.492
+literal+roles weights [0.23 0.77]
+valid base   ppl   98.346  bits 6.61980  hit 17.915%
+fit+apply_s 0.512 fit+apply_s 0.559 fit+apply_s 0.614
+test base    ppl   95.581  bits 6.57866  hit 17.027% novel2 96.350 known 112.290
+ 0.2432s reliability  ppl   89.196  bits 6.47891  hit 17.331% novel2 90.009 known 112.449
+ 0.2690s recent       ppl   81.503  bits 6.34878  hit 18.767% novel2 83.750 known 105.581
+ 0.2655s context      ppl   77.843  bits 6.28250  hit 22.107% novel2 82.591 known 102.417
+transformer weights [1.]
+valid base   ppl   96.833  bits 6.59743  hit 17.742%
+fit+apply_s 0.470 fit+apply_s 0.512 fit+apply_s 0.665
+test base    ppl   94.360  bits 6.56011  hit 16.712% novel2 94.242 known 111.265
+ 0.2404s reliability  ppl   87.610  bits 6.45302  hit 17.891% novel2 87.366 known 111.288
+ 0.2782s recent       ppl   81.353  bits 6.34612  hit 18.822% novel2 82.982 known 106.101
+ 0.3064s context      ppl   77.453  bits 6.27525  hit 21.961% novel2 81.217 known 102.116
+literal+transformer weights [0.29 0.71]
+valid base   ppl   91.229  bits 6.51141  hit 18.424%
+fit+apply_s 0.522 fit+apply_s 0.578 fit+apply_s 0.553
+test base    ppl   88.993  bits 6.47563  hit 17.398% novel2 89.966 known 104.486
+ 0.2507s reliability  ppl   83.880  bits 6.39025  hit 18.317% novel2 85.420 known 105.296
+ 0.2764s recent       ppl   77.630  bits 6.27855  hit 19.484% novel2 80.476 known 100.230
+ 0.3065s context      ppl   74.364  bits 6.21654  hit 22.107% novel2 79.599 known 97.197
+
+ torah
+integer order 5 fit_s 0.0349 rows 320735 allocated_bytes 16777416
+valid read_s 1.3048 ppl 44.3182 hit 31.0949
+test read_s 1.2388 ppl 55.6465 hit 26.2840
+literal weights [1.]
+valid base   ppl   44.318  bits 5.46983  hit 31.095%
+fit+apply_s 0.224 fit+apply_s 0.291 fit+apply_s 0.323
+test base    ppl   55.646  bits 5.79822  hit 26.284% novel2 70.406 known 55.532
+ 0.1263s reliability  ppl   53.575  bits 5.74347  hit 26.866% novel2 67.662 known 53.778
+ 0.1642s recent       ppl   45.088  bits 5.49466  hit 28.057% novel2 58.097 known 46.239
+ 0.1444s context      ppl   41.178  bits 5.36382  hit 29.570% novel2 54.484 known 42.262
+literal+roles weights [0.45 0.55]
+valid base   ppl   38.349  bits 5.26111  hit 31.832%
+fit+apply_s 0.235 fit+apply_s 0.285 fit+apply_s 0.326
+test base    ppl   47.382  bits 5.56626  hit 27.403% novel2 56.710 known 47.200
+ 0.1270s reliability  ppl   46.275  bits 5.53217  hit 27.669% novel2 54.165 known 46.230
+ 0.1447s recent       ppl   39.018  bits 5.28607  hit 28.844% novel2 47.031 known 39.829
+ 0.1482s context      ppl   36.110  bits 5.17434  hit 29.913% novel2 44.471 known 36.875
+transformer weights [1.]
+valid base   ppl   37.348  bits 5.22298  hit 30.485%
+fit+apply_s 0.237 fit+apply_s 0.305 fit+apply_s 0.295
+test base    ppl   46.931  bits 5.55248  hit 26.999% novel2 58.230 known 46.110
+ 0.1264s reliability  ppl   43.851  bits 5.45453  hit 27.409% novel2 52.770 known 43.497
+ 0.1583s recent       ppl   39.601  bits 5.30745  hit 28.123% novel2 48.971 known 40.134
+ 0.1604s context      ppl   35.338  bits 5.14316  hit 29.581% novel2 44.278 known 35.874
+literal+transformer weights [0.37 0.63]
+valid base   ppl   31.599  bits 4.98181  hit 32.225%
+fit+apply_s 0.291 fit+apply_s 0.389 fit+apply_s 0.390
+test base    ppl   40.110  bits 5.32588  hit 28.057% novel2 48.693 known 39.560
+ 0.1541s reliability  ppl   39.425  bits 5.30104  hit 28.389% novel2 47.429 known 39.068
+ 0.1835s recent       ppl   35.146  bits 5.13531  hit 29.160% novel2 43.191 known 35.602
+ 0.1691s context      ppl   32.571  bits 5.02552  hit 30.262% novel2 41.019 known 33.018

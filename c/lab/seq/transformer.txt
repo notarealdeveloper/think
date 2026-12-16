@@ -1,0 +1,42 @@
+causality, probability mass and finite differences passed
+
+austen seed=19 V=3602 tokens=115950/14494/14494
+parameters 271058 bytes 1084232
+ 1 train_bits=7.4584 valid n=14493 bits=6.594297 ppl=96.623 hit=17.609% fit_s=4.398
+ 2 train_bits=6.6125 valid n=14493 bits=6.364573 ppl=82.400 hit=19.306% fit_s=8.706
+ 3 train_bits=6.3365 valid n=14493 bits=6.299557 ppl=78.769 hit=19.747% fit_s=13.719
+ 4 train_bits=6.1367 valid n=14493 bits=6.243740 ppl=75.780 hit=20.168% fit_s=18.203
+ 5 train_bits=5.9919 valid n=14493 bits=6.222249 ppl=74.659 hit=20.161% fit_s=22.480
+ 6 train_bits=5.8666 valid n=14493 bits=6.224400 ppl=74.771 hit=20.624% fit_s=26.834
+ 7 train_bits=5.7878 valid n=14493 bits=6.220812 ppl=74.585 hit=20.431% fit_s=31.207
+ 8 train_bits=5.7046 valid n=14493 bits=6.235319 ppl=75.339 hit=20.196% fit_s=35.297
+ 9 train_bits=5.6430 valid n=14493 bits=6.237994 ppl=75.479 hit=20.582% fit_s=39.544
+best=7 best_fit_s=31.207 total_fit_s=39.544 val_s=4.396 test_s=0.463
+test n=14493 bits=6.345871 ppl=81.339 hit=20.120%
+
+shake seed=19 V=4096 tokens=202874/25359/25360
+parameters 303168 bytes 1212672
+ 1 train_bits=7.5163 valid n=25358 bits=6.874713 ppl=117.353 hit=16.512% fit_s=9.515
+ 2 train_bits=6.9598 valid n=25358 bits=6.710517 ppl=104.729 hit=17.028% fit_s=18.636
+ 3 train_bits=6.7291 valid n=25358 bits=6.678863 ppl=102.456 hit=16.969% fit_s=27.897
+ 4 train_bits=6.5783 valid n=25358 bits=6.631299 ppl=99.133 hit=17.710% fit_s=38.034
+ 5 train_bits=6.4710 valid n=25358 bits=6.597429 ppl=96.833 hit=17.742% fit_s=46.817
+ 6 train_bits=6.3987 valid n=25358 bits=6.600878 ppl=97.065 hit=17.848% fit_s=56.802
+ 7 train_bits=6.3353 valid n=25358 bits=6.600525 ppl=97.041 hit=17.880% fit_s=65.991
+best=5 best_fit_s=46.817 total_fit_s=65.991 val_s=9.297 test_s=1.463
+test n=25359 bits=6.560102 ppl=94.360 hit=16.712%
+
+torah seed=19 V=2838 tokens=144394/18049/18050
+parameters 221398 bytes 885592
+ 1 train_bits=6.2842 valid n=18048 bits=5.868581 ppl=58.428 hit=26.147% fit_s=4.607
+ 2 train_bits=5.2645 valid n=18048 bits=5.562546 ppl=47.260 hit=28.025% fit_s=9.542
+ 3 train_bits=4.9224 valid n=18048 bits=5.458170 ppl=43.962 hit=28.867% fit_s=14.108
+ 4 train_bits=4.6894 valid n=18048 bits=5.331628 ppl=40.270 hit=28.723% fit_s=18.786
+ 5 train_bits=4.5577 valid n=18048 bits=5.343074 ppl=40.591 hit=29.217% fit_s=23.924
+ 6 train_bits=4.4438 valid n=18048 bits=5.315489 ppl=39.822 hit=28.995% fit_s=28.593
+ 7 train_bits=4.3866 valid n=18048 bits=5.269959 ppl=38.585 hit=29.748% fit_s=33.227
+ 8 train_bits=4.3231 valid n=18048 bits=5.250962 ppl=38.080 hit=30.591% fit_s=38.313
+ 9 train_bits=4.2595 valid n=18048 bits=5.255108 ppl=38.190 hit=30.025% fit_s=43.139
+10 train_bits=4.2282 valid n=18048 bits=5.223026 ppl=37.350 hit=30.485% fit_s=48.031
+best=10 best_fit_s=48.031 total_fit_s=48.031 val_s=5.605 test_s=0.565
+test n=18049 bits=5.552547 ppl=46.934 hit=26.999%

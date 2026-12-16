@@ -1,0 +1,12 @@
+shake V 4096
+train 202874 unknown 8927 7332f5332f691db4
+valid 25359 unknown 2017 50b8fd5ef10a3e21
+test 25360 unknown 2968 001627069c6bea03
+austen V 3602
+train 115950 unknown 2375 204f11bbaf26ce4e
+valid 14494 unknown 438 664c83c40889ed83
+test 14494 unknown 481 518dfdebddbbf7dc
+torah V 2838
+train 144394 unknown 1448 3be816710f8dc7d9
+valid 18049 unknown 595 ef6bcbc8c1cd656d
+test 18050 unknown 665 95049a31784aa032

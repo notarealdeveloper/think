@@ -1,0 +1,28 @@
+train_eighths=1 worlds=20 pairs=10210 cues=20 perfect_partitions=0 overrides=213 true_overrides=162
+total_bytes=852519 max_bytes=59688
+set trials suffix5 skip_copy shuffled swap types types_own duplicate_cue
+new_regular 64610 6818 6603 7964 8934 13856 13856 6927
+reverse_sensitive 42746 4507 4402 5275 4844 9289 9289 4630
+known_idiom 1007 310 1007 143 106 845 1007 313
+new_idiom 7100 969 1001 848 878 871 871 979
+train_eighths=2 worlds=20 pairs=20364 cues=20 perfect_partitions=10 overrides=2003 true_overrides=1998
+total_bytes=32737 max_bytes=2049
+set trials suffix5 skip_copy shuffled swap types types_own duplicate_cue
+new_regular 55465 5693 5134 7121 14582 55008 55008 6793
+reverse_sensitive 36742 3665 3281 4629 42 36450 36450 4485
+known_idiom 2016 460 2016 255 215 18 2016 285
+new_idiom 6091 838 827 733 671 7 7 753
+train_eighths=3 worlds=20 pairs=30833 cues=20 perfect_partitions=20 overrides=3010 true_overrides=3010
+total_bytes=32430 max_bytes=1686
+set trials suffix5 skip_copy shuffled swap types types_own duplicate_cue
+new_regular 45990 4866 3894 5695 12224 45990 45990 5737
+reverse_sensitive 30366 3231 2557 3669 0 30366 30366 3774
+known_idiom 3010 605 3010 361 327 0 3010 443
+new_idiom 5097 623 653 613 563 0 0 670
+train_eighths=4 worlds=20 pairs=40893 cues=20 perfect_partitions=20 overrides=4063 true_overrides=4063
+total_bytes=35589 max_bytes=1872
+set trials suffix5 skip_copy shuffled swap types types_own duplicate_cue
+new_regular 36983 3881 2819 4681 9798 36983 36983 4556
+reverse_sensitive 24476 2595 1890 3042 0 24476 24476 3054
+known_idiom 4063 769 4063 505 450 0 4063 563
+new_idiom 4044 518 531 483 440 0 0 506

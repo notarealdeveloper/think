@@ -1,0 +1,8 @@
+/data/
+/predict
+/check
+*.so
+__pycache__/
+*.o
+/roles/native
+/probe/probe

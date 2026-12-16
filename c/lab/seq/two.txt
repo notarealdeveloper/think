@@ -1,0 +1,27 @@
+
+ austen
+literal+native weights [0.44 0.56]
+valid base   ppl   74.454  bits 6.21828  hit 20.700%
+fit+apply_s 0.305 fit+apply_s 0.372 fit+apply_s 0.393
+test base    ppl   82.436  bits 6.36520  hit 20.313% novel2 84.637 known 85.103
+ 0.1389s reliability  ppl   81.340  bits 6.34590  hit 20.196% novel2 82.252 known 84.161
+ 0.1919s recent       ppl   78.859  bits 6.30121  hit 20.486% novel2 79.951 known 81.778
+ 0.1777s context      ppl   78.190  bits 6.28891  hit 20.500% novel2 79.492 known 81.110
+
+ shake
+literal+native weights [0.4 0.6]
+valid base   ppl  101.792  bits 6.66948  hit 17.557%
+fit+apply_s 0.530 fit+apply_s 0.479 fit+apply_s 0.686
+test base    ppl   98.702  bits 6.62501  hit 16.830% novel2 103.379 known 116.475
+ 0.2182s reliability  ppl   92.532  bits 6.53188  hit 17.378% novel2 96.707 known 116.914
+ 0.2837s recent       ppl   84.431  bits 6.39970  hit 18.656% novel2 89.684 known 109.543
+ 0.3101s context      ppl   80.604  bits 6.33277  hit 21.771% novel2 88.538 known 106.217
+
+ torah
+literal+native weights [0.57 0.43]
+valid base   ppl   39.417  bits 5.30074  hit 31.538%
+fit+apply_s 0.306 fit+apply_s 0.382 fit+apply_s 0.371
+test base    ppl   48.666  bits 5.60483  hit 27.132% novel2 58.804 known 48.471
+ 0.1451s reliability  ppl   47.545  bits 5.57122  hit 27.265% novel2 56.571 known 47.541
+ 0.2007s recent       ppl   40.046  bits 5.32358  hit 28.827% novel2 48.978 known 40.932
+ 0.1845s context      ppl   37.027  bits 5.21051  hit 29.935% novel2 46.367 known 37.859
